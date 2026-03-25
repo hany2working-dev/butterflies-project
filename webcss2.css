@@ -1,0 +1,53 @@
+.one {
+    color: blueviolet;
+    margin: 0  ;
+    font-size: 70px;
+        background-color: rgb(203, 206, 186);
+        display: flex ;
+        justify-content: center;
+
+}
+.img1 {
+    margin: 0 auto;
+    display: block;
+}
+.conta  {
+    font-size: 23px;
+}
+.contaE  {
+    font-size: 23px;
+}
+.button {padding: 15px 30px;
+    font-size: 40px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+}
+.button2 {padding: 15px 30px;
+    font-size: 40px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+.button1 {padding: 15px 30px;
+    font-size: 35px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    font-style: italic;
+    background-color: aquamarine;
+    cursor: pointer;
+
+
+}.button3 {padding: 15px 30px;
+    font-size: 35px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    font-style: italic;
+    background-color: aquamarine;
+    cursor: pointer;
+}
+.contaE {
+    display: none;}
