@@ -12,6 +12,8 @@ A creative web application designed to showcase beautiful butterfly species with
 - HTML5
 - CSS3
 - Vanilla JavaScript
+- React
+-  Vite
 
 ### 🚀 Build/Deploy Instructions
 1. Clone the repository: `git clone https://github.com`
