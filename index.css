@@ -1,0 +1,45 @@
+
+body {
+  margin: 0;
+font-size: 29px;
+font-weight: bold;
+text-shadow: #180ddf 0.5px 0.5px;
+color: rgb(0, 0, 0);
+}
+.background{
+  background-image: url(https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/147B7/production/_113459838_gettyimages-660311830.jpg.webp);
+height: 100vh;
+background-size: cover;
+background-position: center;
+z-index: -1;
+position: fixed; /* أفضل من absolute لتبقى الخلفية ثابتة خلف النص */
+  top: 0;
+  left: 0;
+  width: 100%; 
+  opacity: .6;
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+
+button{
+  padding: 15px;
+  cursor: pointer;
+}
+.title{
+  font-size: 50px;
+  font-weight: bolder;
+  color: rgb(9, 17, 105);
+  text-shadow: rgb(0, 255, 89) 3px 3px;
+  margin: 10PX 0PX 30PX 0PX;
+}
